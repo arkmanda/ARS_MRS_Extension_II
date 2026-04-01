@@ -1,0 +1,43 @@
+# Environment
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+._.DS_Store
+
+# Large checkpoint and results files
+savedagents/
+results/
+dataset/
+
+# Temporary/runtime files
+logs/
+*.pkl
+*.npy
+*.tmp
+.post_training.lock
+
+# Model outputs (regenerated on each run)
+*.json
+!config*.json
+!requirements.txt
+
+# Byte-compiled files
+*.pyc
+*.pyo
+*.pyd
