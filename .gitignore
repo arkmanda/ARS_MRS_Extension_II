@@ -1,7 +1,6 @@
 # Environment
 .venv/
 venv/
-env/
 ENV/
 *.egg-info/
 __pycache__/
@@ -23,16 +22,31 @@ Thumbs.db
 # Large checkpoint and results files
 savedagents/
 results/
-dataset/
+logs/
+
+# Development/debug/test scripts (never commit)
+test_*.py
+patch_*.py
+apply_*.py
+fix_*.py
+add_metrics_plan.txt
+some_script.py
+run_full_experiment.sh
+run_mrs_sensitivity.sh
+run_single_experiment.sh
+run_smoke_test.sh
+run_single_experiment.sh
+launch_experiments.sh
+monitor_overnight.sh
+verify_setup.sh
 
 # Temporary/runtime files
-logs/
 *.pkl
 *.npy
 *.tmp
 .post_training.lock
 
-# Model outputs (regenerated on each run)
+# Model outputs (regenerated on each run) - except critical configs
 *.json
 !config*.json
 !requirements.txt

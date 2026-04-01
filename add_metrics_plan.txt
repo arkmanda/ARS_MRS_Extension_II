@@ -1,7 +1,0 @@
-The user wants to add ARS_Original metrics to ARS_MRS_Fixed/simulation.py & visualization.py
-Metrics to add:
-- Reintegration Score (Dropout Analysis)
-- Distance Benefit
-- Traffic Benefit
-- Gini Coefficient, Lorenz Curves
-- Traffic Density
