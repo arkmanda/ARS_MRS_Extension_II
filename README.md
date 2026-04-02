@@ -12,11 +12,13 @@ Features:
 ## Directory
 
 ```
+├── dataset/                # NYC TLC Data
 ├── env/                    # Environment and agents
 ├── models/                 # MADDPG neural networks
 ├── objectives/             # Reward functions (ARS vs MRS)
 ├── metrics/                # Evaluation metrics
 ├── social_cohesion/        # Network analysis
+├── utils/                  # Replay buffer etc for MADDPG
 ├── config.py               # Experiment configuration
 ├── train.py                # Training entry point
 ├── simulation.py           # Evaluation/inference
